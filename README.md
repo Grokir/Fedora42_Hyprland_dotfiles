@@ -51,6 +51,7 @@ cp -r dotfiles/* $HOME/.config
 
 # Screenshots
 
+## Example 1
 ![](/screenshots/1.png)
 
 ![](/screenshots/2.png)
@@ -61,5 +62,9 @@ cp -r dotfiles/* $HOME/.config
 
 ![](/screenshots/5.png)
 
+## Example 2
 
+![](/screenshots/6.png)
+
+![](/screenshots/7.png)
 
